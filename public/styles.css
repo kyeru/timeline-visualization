@@ -1,0 +1,258 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  color: #1f2937;
+  background: #f9fafb;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 16px 24px;
+  border-bottom: 1px solid #e5e7eb;
+  background: #ffffff;
+}
+
+.link-button {
+  text-decoration: none;
+  padding: 8px 12px;
+  border-radius: 8px;
+  border: 1px solid #d1d5db;
+  color: #111827;
+  background: #ffffff;
+}
+
+.timeline {
+  max-width: 860px;
+  margin: 0 auto;
+  padding: 0 16px 16px;
+  max-height: 72vh;
+  overflow-y: auto;
+}
+
+.timeline-panel {
+  max-width: 860px;
+  margin: 24px auto;
+}
+
+.timeline-controls {
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  gap: 8px;
+  padding: 0 16px 12px;
+  position: sticky;
+  top: 0;
+  background: #f9fafb;
+  z-index: 1;
+}
+
+.zoom-status {
+  color: #4b5563;
+  font-size: 14px;
+}
+
+.zoom-buttons {
+  display: flex;
+  gap: 8px;
+}
+
+.zoom-buttons button {
+  margin-top: 0;
+  width: auto;
+}
+
+.timeline-list {
+  position: relative;
+  padding-left: 0;
+}
+
+.timeline-list::before {
+  content: "";
+  position: absolute;
+  left: 56px;
+  top: 0;
+  bottom: 0;
+  width: 36px;
+  border-radius: 999px;
+  background: linear-gradient(180deg, #d1d5db 0%, #9ca3af 100%);
+}
+
+.timeline-row {
+  display: grid;
+  grid-template-columns: 140px minmax(0, 1fr);
+  gap: 12px;
+  position: relative;
+  margin: 10px 0;
+}
+
+.timeline-rail {
+  position: relative;
+  min-height: 64px;
+}
+
+.timeline-month-label,
+.timeline-month-placeholder {
+  min-height: 22px;
+}
+
+.timeline-month-label {
+  display: flex;
+  justify-content: center;
+}
+
+.timeline-month-label span {
+  display: inline-block;
+  background: rgba(15, 23, 42, 0.86);
+  color: #ffffff;
+  font-size: 12px;
+  line-height: 1;
+  padding: 5px 10px;
+  border-radius: 6px;
+}
+
+.timeline-marker {
+  position: absolute;
+  top: 32px;
+  left: 74px;
+  transform: translateX(-50%);
+  width: 14px;
+  height: 14px;
+  border-radius: 999px;
+  border: 2px solid #ffffff;
+  background: #f59e0b;
+  box-shadow: 0 0 0 2px rgba(245, 158, 11, 0.25);
+}
+
+.timeline-marker.high {
+  background: #dc2626;
+  box-shadow: 0 0 0 3px rgba(220, 38, 38, 0.35), 0 0 12px rgba(220, 38, 38, 0.35);
+}
+
+.timeline-marker.mid {
+  background: #f97316;
+  box-shadow: 0 0 0 2px rgba(249, 115, 22, 0.32);
+}
+
+.timeline-marker.low {
+  background: #facc15;
+  box-shadow: 0 0 0 2px rgba(250, 204, 21, 0.28);
+}
+
+.timeline-item {
+  border-left: 4px solid #9ca3af;
+  background: #ffffff;
+  border-radius: 8px;
+  padding: 12px 16px;
+  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.05);
+}
+
+.timeline-item.high {
+  border-left-color: #dc2626;
+  padding: 18px 20px;
+  background: linear-gradient(90deg, rgba(220, 38, 38, 0.08) 0%, rgba(255, 255, 255, 1) 22%);
+  box-shadow: 0 3px 12px rgba(220, 38, 38, 0.12);
+}
+
+.timeline-item.mid {
+  border-left-color: #f97316;
+}
+
+.timeline-item.low {
+  border-left-color: #facc15;
+}
+
+.timeline-body {
+  min-width: 0;
+}
+
+.timeline-item.high .timeline-body {
+  border: 2px solid #dc2626;
+  border-radius: 10px;
+  padding: 14px 16px;
+  background: rgba(255, 255, 255, 0.92);
+}
+
+.timeline-item.high .timeline-meta {
+  font-size: 15px;
+}
+
+.timeline-item.high .timeline-description {
+  font-size: 18px;
+  line-height: 1.45;
+}
+
+.timeline-meta {
+  display: flex;
+  gap: 12px;
+  font-size: 13px;
+  color: #4b5563;
+}
+
+.timeline-description {
+  margin: 8px 0 0;
+  font-size: 15px;
+}
+
+.manage-layout {
+  max-width: 980px;
+  margin: 24px auto;
+  padding: 0 16px 24px;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+}
+
+.panel {
+  background: #ffffff;
+  border: 1px solid #e5e7eb;
+  border-radius: 8px;
+  padding: 16px;
+}
+
+label {
+  display: block;
+  margin-bottom: 12px;
+  font-size: 14px;
+}
+
+input,
+select,
+button {
+  display: block;
+  width: 100%;
+  margin-top: 6px;
+  padding: 8px 10px;
+  border: 1px solid #d1d5db;
+  border-radius: 8px;
+  font-size: 14px;
+}
+
+.actions {
+  display: flex;
+  gap: 8px;
+}
+
+.event-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.event-row {
+  border: 1px solid #e5e7eb;
+  border-radius: 8px;
+  padding: 10px;
+  margin-bottom: 8px;
+}
+
+.event-row .buttons {
+  display: flex;
+  gap: 8px;
+  margin-top: 8px;
+}

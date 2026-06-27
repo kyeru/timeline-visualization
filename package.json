@@ -1,0 +1,14 @@
+{
+  "name": "timeline-visualization",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Local timeline visualization and event management app",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2",
+    "js-yaml": "^4.1.0"
+  }
+}

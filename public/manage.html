@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Manage Timeline Events</title>
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <header class="header">
+      <h1>Manage Events</h1>
+      <a class="link-button" href="/">Back to Timeline</a>
+    </header>
+    <main class="manage-layout">
+      <section class="panel">
+        <h2>Add / Update Event</h2>
+        <form id="event-form">
+          <input type="hidden" id="event-id" />
+          <label>
+            Date and time
+            <input id="datetime" type="datetime-local" required />
+          </label>
+          <label>
+            One-liner description
+            <input id="description" type="text" maxlength="120" required />
+          </label>
+          <label>
+            Reference link (optional)
+            <input id="referenceLink" type="url" />
+          </label>
+          <label>
+            Significance
+            <select id="significance" required>
+              <option value="High">High</option>
+              <option value="Mid">Mid</option>
+              <option value="Low">Low</option>
+            </select>
+          </label>
+          <div class="actions">
+            <button type="submit">Save</button>
+            <button id="reset-button" type="button">Reset</button>
+          </div>
+        </form>
+      </section>
+      <section class="panel">
+        <h2>Event List</h2>
+        <ul id="event-list" class="event-list"></ul>
+      </section>
+    </main>
+    <script src="/manage.js"></script>
+  </body>
+</html>

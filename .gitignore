@@ -1,0 +1,35 @@
+node_modules/
+
+# Cursor / Electron IDE profile artifacts (must not live in project root)
+Backups/
+blob_storage/
+Cache/
+CachedData/
+CachedProfilesData/
+Code Cache/
+Crashpad/
+DawnGraphiteCache/
+DawnWebGPUCache/
+Dictionaries/
+GPUCache/
+Local Storage/
+logs/
+process-monitor/
+sentry/
+Session Storage/
+Shared Dictionary/
+User/
+code.lock
+Cookies
+Cookies-journal
+DIPS
+DIPS-wal
+SharedStorage
+SharedStorage-wal
+Trust Tokens
+Trust Tokens-journal
+machineid
+languagepacks.json
+Preferences
+Network Persistent State
+TransportSecurity
